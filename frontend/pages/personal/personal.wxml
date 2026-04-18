@@ -1,0 +1,60 @@
+<view class="container">
+  <!-- 学习记录 -->
+  <view class="personal-section">
+    <view class="personal-section__header">学习记录</view>
+    <view class="personal-section__content">
+      <view wx:for="{{learningRecords}}" wx:key="index" class="list-item">
+        <view class="list-item__left">
+          <view>{{item.subject}}</view>
+          <view class="list-item__time">{{item.time}}</view>
+        </view>
+        <view class="list-item__right">
+          <view class="list-item__score">{{item.score}} 分</view>
+        </view>
+      </view>
+      <view wx:if="{{learningRecords.length === 0}}" class="empty-record">
+        暂无学习记录
+      </view>
+    </view>
+  </view>
+
+  <!-- 错题本 -->
+  <view class="personal-section">
+    <view class="personal-section__header">错题本</view>
+    <view class="personal-section__content">
+      <view wx:for="{{wrongQuestions}}" wx:key="index" class="list-item">
+        <view class="list-item__left">
+          <view>{{item.subject}}</view>
+          <view class="list-item__count">错误 {{item.count}} 次</view>
+        </view>
+        <view class="list-item__right">
+          <view class="list-item__arrow">→</view>
+        </view>
+      </view>
+      <view wx:if="{{wrongQuestions.length === 0}}" class="empty-record">
+        暂无错题
+      </view>
+    </view>
+  </view>
+
+  <!-- 学习统计 -->
+  <view class="personal-section">
+    <view class="personal-section__header">学习统计</view>
+    <view class="personal-section__content">
+      <view class="stats-grid">
+        <view class="stats-item">
+          <view class="stats-value">{{totalQuestions}}</view>
+          <view class="stats-label">总刷题数</view>
+        </view>
+        <view class="stats-item">
+          <view class="stats-value">{{correctRate}}%</view>
+          <view class="stats-label">正确率</view>
+        </view>
+        <view class="stats-item">
+          <view class="stats-value">{{totalTime}}</view>
+          <view class="stats-label">学习时长</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

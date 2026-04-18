@@ -1,0 +1,16 @@
+/* 按钮容器样式 */
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40rpx;
+}
+
+.btn-prev,
+.btn-next {
+  flex: 1;
+  margin: 0 10rpx;
+}
+
+.btn-submit {
+  width: 100%;
+}

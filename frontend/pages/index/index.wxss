@@ -1,0 +1,20 @@
+/* 个人中心入口样式 */
+.personal-entrance {
+  position: fixed;
+  top: 20rpx;
+  right: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 100;
+}
+
+.personal-entrance__icon {
+  font-size: 40rpx;
+  margin-bottom: 5rpx;
+}
+
+.personal-entrance__text {
+  font-size: 20rpx;
+  color: #666666;
+}

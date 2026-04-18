@@ -1,0 +1,37 @@
+/* 错题样式 */
+.wrong-question {
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #E0E0E0;
+}
+
+.wrong-question:last-child {
+  border-bottom: none;
+}
+
+.wrong-question__number {
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+  color: #FF5252;
+}
+
+.wrong-question__content {
+  font-size: 26rpx;
+  color: #666666;
+  line-height: 36rpx;
+}
+
+/* 无错题提示 */
+.no-wrong-questions {
+  text-align: center;
+  padding: 40rpx 0;
+  color: #4CAF50;
+  font-size: 28rpx;
+}
+
+/* 返回按钮样式 */
+.btn-back {
+  background-color: #E0E0E0;
+  color: #333333;
+  margin-top: 20rpx;
+}

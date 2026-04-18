@@ -1,0 +1,52 @@
+<view class="container">
+  <!-- 题目展示区 -->
+  <view class="question">
+    <view class="question__header">
+      第 {{currentIndex + 1}} 题 / 共 {{questions.length}} 题
+    </view>
+    <view class="question__content">
+      {{currentQuestion.content}}
+    </view>
+    <view class="question__options">
+      <view 
+        wx:for="{{currentQuestion.options}}" 
+        wx:key="index"
+        class="question__option {{selectedOption === index ? 'selected' : ''}}"
+        bindtap="selectOption" 
+        data-index="{{index}}"
+      >
+        {{item}}
+      </view>
+    </view>
+  </view>
+
+  <!-- 导航区 -->
+  <view class="progress-bar">
+    <view class="progress-bar__fill" style="width: {{(currentIndex + 1) / questions.length * 100}}%"></view>
+  </view>
+
+  <!-- 操作按钮 -->
+  <view class="btn-container">
+    <button 
+      wx:if="{{currentIndex > 0}}" 
+      class="btn btn-prev"
+      bindtap="prevQuestion"
+    >
+      上一题
+    </button>
+    <button 
+      wx:if="{{currentIndex < questions.length - 1}}" 
+      class="btn btn-next"
+      bindtap="nextQuestion"
+    >
+      下一题
+    </button>
+    <button 
+      wx:if="{{currentIndex === questions.length - 1}}" 
+      class="btn btn-submit"
+      bindtap="submitAnswers"
+    >
+      提交答案
+    </button>
+  </view>
+</view>

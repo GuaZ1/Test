@@ -1,0 +1,42 @@
+<view class="container">
+  <!-- 成绩展示区 -->
+  <view class="result-score">
+    {{score.toFixed(1)}} 分
+  </view>
+
+  <!-- 统计信息 -->
+  <view class="result-stats">
+    <view class="result-stat-item">
+      <view class="result-stat-value">{{correctCount}}</view>
+      <view class="result-stat-label">正确题数</view>
+    </view>
+    <view class="result-stat-item">
+      <view class="result-stat-value">{{totalQuestions - correctCount}}</view>
+      <view class="result-stat-label">错误题数</view>
+    </view>
+    <view class="result-stat-item">
+      <view class="result-stat-value">{{Math.round((correctCount / totalQuestions) * 100)}}%</view>
+      <view class="result-stat-label">正确率</view>
+    </view>
+  </view>
+
+  <!-- 错题分析 -->
+  <view class="card">
+    <view class="subtitle">错题分析</view>
+    <view wx:if="{{wrongQuestions.length > 0}}">
+      <view wx:for="{{wrongQuestions}}" wx:key="index" class="wrong-question">
+        <view class="wrong-question__number">第 {{item + 1}} 题</view>
+        <view class="wrong-question__content">
+          这道题您答错了，请查看解析。
+        </view>
+      </view>
+    </view>
+    <view wx:else class="no-wrong-questions">
+      恭喜您，没有错题！
+    </view>
+  </view>
+
+  <!-- 操作按钮 -->
+  <button class="btn" bindtap="restart">重新练习</button>
+  <button class="btn btn-back" bindtap="backToHome">返回首页</button>
+</view>

@@ -1,0 +1,63 @@
+/* 学习记录时间样式 */
+.list-item__time {
+  font-size: 20rpx;
+  color: #999999;
+  margin-top: 5rpx;
+}
+
+/* 学习记录分数样式 */
+.list-item__score {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #1E88E5;
+}
+
+/* 错题本错误次数样式 */
+.list-item__count {
+  font-size: 20rpx;
+  color: #999999;
+  margin-top: 5rpx;
+}
+
+/* 箭头样式 */
+.list-item__arrow {
+  font-size: 32rpx;
+  color: #999999;
+}
+
+/* 空记录提示 */
+.empty-record {
+  text-align: center;
+  padding: 40rpx 0;
+  color: #999999;
+  font-size: 26rpx;
+}
+
+/* 统计网格样式 */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20rpx;
+}
+
+/* 统计项样式 */
+.stats-item {
+  text-align: center;
+  padding: 20rpx;
+  background-color: #F5F5F5;
+  border-radius: 10rpx;
+}
+
+/* 统计值样式 */
+.stats-value {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #1E88E5;
+  margin-bottom: 10rpx;
+}
+
+/* 统计标签样式 */
+.stats-label {
+  font-size: 20rpx;
+  color: #666666;
+}

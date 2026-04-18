@@ -1,0 +1,229 @@
+/* 全局样式 */
+page {
+  background-color: #F5F5F5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.container {
+  padding: 20rpx;
+}
+
+/* 按钮样式 */
+.btn {
+  display: block;
+  width: 100%;
+  height: 80rpx;
+  line-height: 80rpx;
+  text-align: center;
+  background-color: #1E88E5;
+  color: white;
+  border-radius: 10rpx;
+  font-size: 32rpx;
+  margin-top: 30rpx;
+}
+
+/* 卡片样式 */
+.card {
+  background-color: white;
+  border-radius: 10rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+/* 标题样式 */
+.title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333333;
+}
+
+/* 副标题样式 */
+.subtitle {
+  font-size: 28rpx;
+  color: #666666;
+  margin-bottom: 15rpx;
+}
+
+/* 文本样式 */
+.text {
+  font-size: 28rpx;
+  color: #333333;
+  line-height: 40rpx;
+}
+
+/* 网格布局 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20rpx;
+  margin-top: 20rpx;
+}
+
+/* 学科卡片样式 */
+.subject-card {
+  background-color: white;
+  border-radius: 10rpx;
+  padding: 30rpx 20rpx;
+  text-align: center;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+.subject-card__title {
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-top: 10rpx;
+  color: #333333;
+}
+
+/* 模式选择样式 */
+.mode-select {
+  display: flex;
+  margin: 30rpx 0;
+  background-color: white;
+  border-radius: 10rpx;
+  overflow: hidden;
+}
+
+.mode-select__item {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx;
+  font-size: 28rpx;
+}
+
+.mode-select__item.active {
+  background-color: #1E88E5;
+  color: white;
+}
+
+/* 题目样式 */
+.question {
+  background-color: white;
+  border-radius: 10rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+.question__header {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333333;
+}
+
+.question__content {
+  font-size: 28rpx;
+  line-height: 40rpx;
+  margin-bottom: 20rpx;
+  color: #333333;
+}
+
+.question__options {
+  margin-top: 20rpx;
+}
+
+.question__option {
+  padding: 20rpx;
+  border: 2rpx solid #E0E0E0;
+  border-radius: 8rpx;
+  margin-bottom: 15rpx;
+  font-size: 26rpx;
+}
+
+.question__option.selected {
+  border-color: #1E88E5;
+  background-color: rgba(30, 136, 229, 0.1);
+}
+
+/* 进度条样式 */
+.progress-bar {
+  width: 100%;
+  height: 10rpx;
+  background-color: #E0E0E0;
+  border-radius: 5rpx;
+  margin: 20rpx 0;
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background-color: #1E88E5;
+  border-radius: 5rpx;
+}
+
+/* 结果页样式 */
+.result-score {
+  font-size: 60rpx;
+  font-weight: bold;
+  color: #1E88E5;
+  text-align: center;
+  margin: 40rpx 0;
+}
+
+.result-stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 30rpx 0;
+}
+
+.result-stat-item {
+  text-align: center;
+}
+
+.result-stat-value {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333333;
+}
+
+.result-stat-label {
+  font-size: 24rpx;
+  color: #666666;
+  margin-top: 10rpx;
+}
+
+/* 个人中心样式 */
+.personal-section {
+  background-color: white;
+  border-radius: 10rpx;
+  margin-bottom: 20rpx;
+  overflow: hidden;
+}
+
+.personal-section__header {
+  padding: 20rpx 30rpx;
+  border-bottom: 1rpx solid #E0E0E0;
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333333;
+}
+
+.personal-section__content {
+  padding: 20rpx 30rpx;
+}
+
+/* 列表项样式 */
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #E0E0E0;
+}
+
+.list-item:last-child {
+  border-bottom: none;
+}
+
+.list-item__left {
+  font-size: 26rpx;
+  color: #333333;
+}
+
+.list-item__right {
+  font-size: 24rpx;
+  color: #999999;
+}

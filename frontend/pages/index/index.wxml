@@ -1,0 +1,43 @@
+<view class="container">
+  <!-- 模式选择 -->
+  <view class="mode-select">
+    <view class="mode-select__item {{mode === 'practice' ? 'active' : ''}}" bindtap="selectMode" data-mode="practice">
+      练习模式
+    </view>
+    <view class="mode-select__item {{mode === 'exam' ? 'active' : ''}}" bindtap="selectMode" data-mode="exam">
+      考试模式
+    </view>
+  </view>
+
+  <!-- 学科选择 -->
+  <view class="subtitle">选择学科</view>
+  <view class="grid">
+    <view class="subject-card" bindtap="selectSubject" data-subject="数学">
+      <view class="subject-card__title">数学</view>
+    </view>
+    <view class="subject-card" bindtap="selectSubject" data-subject="语文">
+      <view class="subject-card__title">语文</view>
+    </view>
+    <view class="subject-card" bindtap="selectSubject" data-subject="英语">
+      <view class="subject-card__title">英语</view>
+    </view>
+    <view class="subject-card" bindtap="selectSubject" data-subject="专业课1">
+      <view class="subject-card__title">专业课1</view>
+    </view>
+    <view class="subject-card" bindtap="selectSubject" data-subject="专业课2">
+      <view class="subject-card__title">专业课2</view>
+    </view>
+    <view class="subject-card" bindtap="selectSubject" data-subject="专业课3">
+      <view class="subject-card__title">专业课3</view>
+    </view>
+    <view class="subject-card" bindtap="selectSubject" data-subject="专业课4">
+      <view class="subject-card__title">专业课4</view>
+    </view>
+  </view>
+
+  <!-- 个人中心入口 -->
+  <navigator url="/pages/personal/personal" class="personal-entrance">
+    <view class="personal-entrance__icon">👤</view>
+    <view class="personal-entrance__text">个人中心</view>
+  </navigator>
+</view>
